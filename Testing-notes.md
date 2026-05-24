@@ -8,4 +8,6 @@ These are oddities, discrepancies, or holes discovered while writing software te
 
 In 2.2.2 Genitive Singular:
 - Potential discrepancy: Compound words formed with *-teach* become genitive *-tí*. No idea why these are 1st declension when *teach* itself is unclassified. Found with díonteach and craobhtheach (not sure why this is lenited either, possible historical reason perhaps).
-- 
+- Dictionary incorrect? _catacóm_ is listed as 1st declension, but it does not follow 1st declension rules. I suspect it is 3rd declension. As it gets the _-a_ suffix.
+- *leann* is a 3rd declension noun as given in the db. See https://www.focloir.ie/en/dictionary/nid/leann
+- There appears to be another pattern not mentioned in the Standard such that [broad vowel] + í + [broad vowel] just drops the last vowel. E.g. *claíomh* -> *claímh* not *claíoimh*
