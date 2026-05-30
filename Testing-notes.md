@@ -16,3 +16,7 @@ In 2.2.2: 1st declension, Genitive Singular:
 - A few words change *úch* to *úigh*, most of them are proper nouns.
 - One example of *eas* -> *eis* for polysyllabic word: *gaistreintríteas* -> *gaistreintríteis*, not *gaistreintrítis*
 - One example of *ea* -> *eai*: "bligeard" => "bligeaird", not "bligird"
+
+In 2.3.2: 2nd declension, Genitive Singular:
+- _scidil_ is an exception to the syncopation rule, most words with this pattern change to `-idle`
+- _blocshliabh_ is another strange one. The genitive also de-lenites the s: *blocsléibhe*
