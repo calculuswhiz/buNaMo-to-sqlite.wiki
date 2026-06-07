@@ -38,7 +38,12 @@ These patterns exhaustively match all valid 2nd declension nouns in the database
 
 There may be more general patterns that I am missing.
 
-- Nouns in the í, aí, íne, and ingthe groups and exceptions will follow those always.
+### Special endings
+
+- Nouns in the í, aí, íne, and ingthe groups and exceptions will follow those always. Otherwise, generally, the following rules apply.
+
+### Slender consonant endings
+
 - For nouns ending in slender consonants, the Alternative Palatalization Syncope + e rule applies to:
   - _obair_ and all compounds thereof
   - _domhain_
@@ -51,5 +56,10 @@ There may be more general patterns that I am missing.
   - some words ending in _consonant_ + _il_, but there's no reliable way to tell which ones. E.g. _scidil_ -> _scidile_, but _caibidil_ -> _caibidle_
   - _-inis_
   - _trilis_
-- The vast majority of nouns ending in slender consonants, however, simply just get +e.
+- Almost all other nouns ending in slender consonants, however, simply just get +e.
 
+### Broad consonants endings
+
+- What the standard was trying to say is that **only** _beann_ and _circe_ are the exceptions where _ea_ is changed to _i_ in monosyllabic nouns. Every other monosyllabic noun ending on _ea_ + _consonant_ is changed to _ei_.
+- For polysyllabic nouns, the _ea_ may be any of Syncope + _e_, _Palatalized_ + _e_, or _Palatalized Alternative_ + e. There does not seem to be any correlation between syllable stress and rule. There are some patterns that apply, that probably need more elaboration later.
+- All nouns ending in broad consonant clusters that are not _-ea_ are just Palatalized + e.
